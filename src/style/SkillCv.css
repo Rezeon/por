@@ -1,0 +1,62 @@
+/* Container utama section skills */
+.awl {
+    width: 100%;
+    height: auto;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    text-align: center;
+}
+
+/* Judul bagian skill */
+.skill {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Wrapper untuk semua skill */
+.cde {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+/* Kotak skill individual */
+.mycode {
+    width: 100px;
+    height: 100px;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 10px;
+    border: 10px #4D77FF solid;
+    border-radius: 50%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* === Responsif untuk layar kecil === */
+@media (max-width: 480px) {
+    .awl {
+        gap: 20px;
+        padding: 30px 10px;
+    }
+
+    .cde {
+        gap: 30px;
+    }
+
+    .mycode {
+        width: 70px;
+        height: 70px;
+        font-size: 12px;
+        padding: 5px;
+        border-width: 7px;
+    }
+}

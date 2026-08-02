@@ -1,0 +1,107 @@
+.ext {
+    display: flex;
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    gap: 20px;
+}
+
+.skill {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+}
+
+.hayk1, .hayk2, .hayk3 {
+    width: 40%;
+    height: 277px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 1px 6px 6px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hayk1 img, .hayk2 img, .hayk3 img {
+    width: 30px;
+    height: 30px;
+    padding: 5px;
+    background-color: wheat;
+    border-radius: 5px;
+}
+
+.hayj {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.hayd {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.whyme {
+    width: 50%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.mee {
+    color: gray;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.yee {
+    font-weight: 500;
+    padding: 5px;
+}
+
+@media (max-width: 480px) {
+    .ext {
+        flex-direction: row;
+        gap: 10px;
+    }
+
+    .skill {
+        gap: 15px;
+    }
+
+    .hayk1, .hayk2, .hayk3 {
+        width: 80%;
+        height: 187px;
+        gap: 5px;
+        padding: 5px;
+        border-radius: 5px;
+        margin-left: 0px;
+    }
+
+    .hayj {
+        font-size: 2vw; 
+    }
+
+    .hayd {
+        font-size: 1.5vw; 
+    }
+
+    .hayk1 img, .hayk2 img, .hayk3 img {
+        width: 22px;
+        height: 22px;
+        padding: 5px;
+        border-radius: 2px;
+    }
+
+    .whyme {
+        padding: 10px;
+        gap: 15px;
+    }
+
+    .yee {
+        font-size: 12px;
+    }
+}
